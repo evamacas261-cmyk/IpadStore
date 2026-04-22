@@ -1,0 +1,292 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+    height: 80px;
+
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* IZQUIERDA */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 45px;
+}
+
+/* TEXTOS */
+.textos h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.textos p {
+    margin: 0;
+    font-size: 13px;
+    color: gray;
+}
+
+/* DERECHA */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* BOTONES GENERALES */
+.btn {
+    padding: 10px 18px;
+    border-radius: 999px; /* totalmente redondeados */
+    border: 1px solid #d2d2d7;
+    
+    background-color: white;
+    color: #1d1d1f;
+    
+    font-size: 14px;
+    font-weight: 500;
+    
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* HOVER SUAVE */
+.btn:hover {
+    background-color: #f5f5f7;
+    border-color: #c7c7cc;
+}
+
+/* CLICK */
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* BOTÓN PRINCIPAL (ej: carrito) */
+.btn-carrito {
+    background-color: #0071e3;
+    color: white;
+    border: none;
+}
+
+/* HOVER carrito */
+.btn-carrito:hover {
+    background-color: #005bb5;
+}
+
+/* OPCIONAL: efecto más moderno */
+.btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.2);
+}
+
+body {
+    margin: 0;
+    background: #f5f5f7;
+}
+
+/* HEADER */
+.header {
+    padding: 15px 40px;
+}
+
+/* LOGO Y TEXO */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 60px;
+}
+
+.textos h1, .textos h2 {
+    margin: 0;
+}
+
+.textos p {
+    margin: 0;
+    color: #ccc;
+}
+
+.modelos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 40px;
+    height: auto;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    margin: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    backdrop-filter: blur(10px); /* efecto glass 🔥 */
+}
+
+.contenedor{
+    padding: 30pt 0 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30pt;
+    background-color: rgb(255, 255, 255);
+}
+.producto {
+    background-color: rgb(255, 255, 255);
+    border-radius: 7%;
+    width: 30vw;
+    transition: all 0.3s ease;
+}
+
+.producto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+h1{
+    padding-left: 7pt;
+}
+
+h2{
+    padding-left: 7pt;
+}
+
+h3{
+    padding-left: 7pt;
+}
+
+h4{
+    padding-left: 7pt;
+}
+
+h5{
+    padding-left: 7pt;
+}
+
+futher{
+    text-align: center;
+}
+
+.carousel-inner {
+    margin-top: 3%;
+    height: 70vh;
+    margin-bottom: 3%;
+}
+
+.carousel-item {
+    height: 70vh;
+    position: relative;
+}
+
+.carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    filter: brightness(0.7);
+}
+
+.imagen img {
+  width: 300px;
+  height: auto;
+}
+
+.imagen {
+  text-align: center;
+}
+
+.producto {
+    max-width: 350px;
+    background: #f5f5f7;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.imagen img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Textos */
+.subtitulo {
+    color: #666;
+    margin-top: -10px;
+}
+
+.descripcion {
+    color: #666;
+    margin: 15px 0;
+}
+
+.pantallachip {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.box {
+    flex: 1;              /* 🔥 ambas cajas iguales */
+    background: #e9e9eb;
+    padding: 12px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* 🔥 alinear arriba */
+}
+
+.box span {
+    display: block;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.box strong {
+    font-size: 0.95rem;
+}
+
+/* Selects */
+label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #666;
+}
+
+.select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 15px;
+    border: none;
+    background: #e9e9eb;
+    margin-bottom: 10px;
+    appearance: none;
+    font-size: 1rem;
+}
+
+/* Botón */
+.btn-carrito {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 20px;
+    background: #8ea3bd;
+    color: white;
+    font-size: 1rem;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.btn-carrito:hover {
+    background: #7a90ac;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: gray;
+}

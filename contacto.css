@@ -1,0 +1,238 @@
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    height: 80px;
+    background-color: #f5f5f7;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Lado izquierdo */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 50px;
+}
+
+/* Textos */
+.textos h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.textos p {
+    margin: 0;
+    font-size: 14px;
+    color: gray;
+}
+
+/* Botón */
+.btn-volver {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+    font-size: 14px;
+
+    transition: all 0.3s ease;
+}
+
+.btn-volver:hover {
+    background-color: #eee;
+}
+
+.contactos{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+
+}
+.info{
+    background: #ffffff;
+    width: 30vw;
+    border-radius: 7%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.via{
+    width: 30vw;
+    padding-left: 330px;
+}
+
+.comunicacion {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 7%;
+  width: 45vw;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.comunicacion h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.comunicacion h3 {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+  font-weight: normal;
+}
+
+h1{
+    padding-left: 7pt;
+}
+
+h2{
+    padding-left: 7pt;
+}
+
+h3{
+    padding-left: 7pt;
+}
+
+h4{
+    padding-left: 7pt;
+}
+
+h5{
+    padding-left: 7pt;
+}
+
+futher{
+    text-align: center;
+}
+
+#contactoform {
+  display: flex;
+  flex-direction: column;
+}
+
+#contactoform label {
+  font-size: 13px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+#contactoform input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f1f2f4;
+  font-size: 14px;
+  outline: none;
+}
+
+#enviar {
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: #7d9cc0;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#enviar:hover {
+  background-color: #6c8eb5;
+}
+
+.preguntas {
+    position: relative;
+    background-image: url(iPads/ContactanosFondo.webp);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    height: 50vh;
+    border-radius: 25px; /* más redondeado */
+    margin: 3% 0;
+    padding: 40px;
+    color: white;
+    overflow: hidden;
+}
+
+/* Overlay oscuro */
+.preguntas::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* oscurece la imagen */
+    border-radius: 25px;
+}
+
+/* Para que el texto quede encima del overlay */
+.preguntas div {
+    position: relative;
+    z-index: 1;
+}
+
+/* Estilos del texto */
+.preguntas h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.preguntas h3 {
+    font-weight: normal;
+    max-width: 600px;
+}
+
+#formresult {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    line-height: 1.6;
+    width: 45vw;
+}
+
+/* Texto inicial */
+#formresult em {
+    display: block;
+    margin-bottom: 15px;
+    color: #888;
+    font-style: normal;
+}
+
+#formresult p {
+    background: #f5f5f7;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin: 8px 0;
+    word-break: break-all;
+}
+
+#formresult strong {
+    color: #1d1d1f;
+}
+
+#formresult p:hover {
+    background: #eaeaf0;
+    transition: 0.3s;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: gray;
+}
+
+
+.iconos {
+    font-size: 30px;
+    margin-bottom: 10px;
+    text-align: center;
+}

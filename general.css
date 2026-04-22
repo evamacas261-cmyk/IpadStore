@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: rgb(228,229,231);
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    height: 80px;
+    background-color: #ffffff;
+    border-bottom: 1px solid rgb(228,229,231);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 50px;
+}
+
+.textos h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.textos p {
+    margin: 0;
+    font-size: 14px;
+    color: rgb(148,178,214);
+}
+
+/* BOTÓN */
+.btn-volver {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid rgb(228,229,231);
+    background-color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-volver:hover {
+    background-color: rgb(228,229,231);
+}
+
+/* CONTENIDO */
+.contactos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.info, .comunicacion {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.info {
+    width: 30vw;
+}
+
+.comunicacion {
+    padding: 25px;
+    width: 45vw;
+}
+
+/* FORM */
+#contactoform input {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgb(228,229,231);
+}
+
+#enviar {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: rgb(148,178,214);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#enviar:hover {
+    background-color: rgb(242,135,153);
+}
+
+/* HERO */
+.preguntas {
+    position: relative;
+    background-image: url(iPads/ContactanosFondo.webp);
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    border-radius: 25px;
+    margin: 3% 0;
+    padding: 40px;
+    color: white;
+}
+
+.preguntas::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    border-radius: 25px;
+}
+
+/* RESULTADO */
+#formresult {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+#formresult p {
+    background: rgb(228,229,231);
+    padding: 12px;
+    border-radius: 10px;
+}
+
+#formresult p:hover {
+    background: rgb(240,221,129);
+}
